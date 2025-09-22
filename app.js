@@ -58,6 +58,19 @@ function adicionarAmigo(){
     }
 }
 
+// Função para listar os amigos na tela
+function listarAmigos() {
+    let listaAmigos = document.getElementById("listaAmigos");
+    listaAmigos.innerHTML = ""; // Limpa a lista antes de adicionar os amigos
+
+    for (let i = 0; i < amigos.length; i++) {
+        let amigo = amigos[i];
+        let itemLista = document.createElement("li");
+        itemLista.textContent = amigo;
+        listaAmigos.appendChild(itemLista);
+    }
+}
+
 // Função para exibir o resultado do sorteio na tela
 function exibirResultado(amigoTirou, amigoSorteado) {
     let resultado = document.getElementById("resultado");
